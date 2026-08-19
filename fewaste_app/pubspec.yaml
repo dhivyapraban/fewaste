@@ -1,0 +1,45 @@
+name: fewaste_app
+description: "fewaste - End-to-end E-Waste Recycling Helper System"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  camera: ^0.11.0+2
+  tflite_flutter: ^0.10.4
+  geolocator: ^13.0.1
+  permission_handler: ^11.3.1
+  google_sign_in: ^6.2.1
+  http: ^1.2.1
+  http_parser: ^4.0.2
+  image_picker: ^1.1.2
+  shared_preferences: ^2.2.3
+  google_fonts: ^6.2.1
+  intl: ^0.19.0
+  font_awesome_flutter: ^10.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "ic_launcher"
+  ios: true
+  image_path: "assets/images/fewaste-logo.png"
+  min_sdk_android: 26
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/
+    - assets/images/

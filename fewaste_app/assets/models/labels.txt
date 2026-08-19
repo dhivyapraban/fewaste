@@ -1,0 +1,8 @@
+0 laptop
+1 smartphone
+2 motherboard
+3 ram_stick
+4 power_supply
+5 pcb_concentrate
+6 gold_fingers
+7 lithium_battery
